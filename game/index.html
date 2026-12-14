@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Banner — a turn-based tactics campaign</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; min-height: 100vh;
+    background: #17100d;
+    background: radial-gradient(1100px 520px at 50% 30%, #33241a 0%, #17100d 70%);
+    color: #f3e9d2;
+    font-family: Georgia, 'Times New Roman', serif;
+    display: flex; flex-direction: column; align-items: center;
+  }
+  main { width: min(1280px, 100vw); padding: 10px 8px 4px; box-sizing: border-box; }
+  canvas {
+    width: 100%; height: auto; display: block;
+    border-radius: 12px;
+    box-shadow: 0 18px 50px rgba(0,0,0,0.65), 0 0 0 1px #6b543a;
+    cursor: pointer;
+  }
+  footer {
+    width: min(1280px, 100vw); box-sizing: border-box;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 8px 10px 14px; font-size: 14px; color: #b8a888;
+  }
+  footer button {
+    font: inherit; font-size: 13px; color: #f3e9d2;
+    background: #3d2f22; border: 1px solid #6b543a; border-radius: 8px;
+    padding: 5px 12px; cursor: pointer;
+  }
+  footer button:hover { background: #543f2a; }
+</style>
+</head>
+<body>
+<main>
+  <canvas id="game" width="1280" height="480"></canvas>
+</main>
+<footer>
+  <span>Ember Banner — three battles, four heroes, one banner. Mouse + keyboard, fully offline.</span>
+  <button id="sound" type="button">🔊 sound on</button>
+</footer>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
